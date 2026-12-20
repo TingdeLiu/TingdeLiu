@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="32" viewBox="0 -2 116 32" role="img" aria-label="Habitat-Sim">
+  <title>Habitat-Sim</title>
+  
+  <rect x=".5" y=".5" width="115" height="27" rx="6" fill="#335ec4" stroke="#fff" stroke-opacity=".16"/>
+  <g transform="translate(9 6) scale(.666667)"><g fill="none" stroke="white" color="white" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m2 10 10-8 10 8v11H2zM8 21V10l4-3 4 3v11"/><path d="M12 7v14M8 10h8" opacity=".6"/></g></g>
+  <text x="32" y="18.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="600" fill="white">Habitat-Sim</text>
+</svg>

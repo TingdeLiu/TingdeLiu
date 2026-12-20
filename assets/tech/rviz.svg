@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="32" viewBox="0 -2 68 32" role="img" aria-label="RViz">
+  <title>RViz</title>
+  
+  <rect x=".5" y=".5" width="67" height="27" rx="6" fill="#27678e" stroke="#fff" stroke-opacity=".16"/>
+  <g transform="translate(9 6) scale(.666667)"><g fill="none" stroke="white" color="white" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7z M12 2v10L3 17m9-5 9 5"/><path d="m3 7 9 5 9-5m-9 5v10" stroke-opacity=".6" stroke-dasharray="2 3"/></g></g>
+  <text x="32" y="18.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="600" fill="white">RViz</text>
+</svg>

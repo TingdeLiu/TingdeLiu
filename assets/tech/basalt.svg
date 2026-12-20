@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="32" viewBox="0 -2 79 32" role="img" aria-label="Basalt">
+  <title>Basalt</title>
+  
+  <rect x=".5" y=".5" width="78" height="27" rx="6" fill="#475361" stroke="#fff" stroke-opacity=".16"/>
+  <g transform="translate(9 6) scale(.666667)"><g fill="none" stroke="white" color="white" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18V9l4-2 4 2v12L6 23ZM10 19V3l4-2 4 2v16l-4 2zM18 10l4 2v6l-4 2M2 9l4 2 4-2M10 3l4 2 4-2M14 5v15M6 11v11" stroke-width="1.5"/></g></g>
+  <text x="32" y="18.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="600" fill="white">Basalt</text>
+</svg>

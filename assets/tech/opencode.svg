@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="32" viewBox="0 -2 104 32" role="img" aria-label="OpenCode">
+  <title>OpenCode</title>
+  <!-- Icon: Simple Icons (CC0), https://github.com/simple-icons/simple-icons -->
+  <rect x=".5" y=".5" width="103" height="27" rx="6" fill="#564ba7" stroke="#fff" stroke-opacity=".16"/>
+  <g transform="translate(9 6) scale(.666667)"><path fill="white" d="M22 24H2V0h20zM17 4.8H7v14.4h10z"/></g>
+  <text x="32" y="18.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="600" fill="white">OpenCode</text>
+</svg>

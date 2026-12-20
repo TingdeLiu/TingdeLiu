@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="51" height="32" viewBox="0 -2 51 32" role="img" aria-label="Pi">
+  <title>Pi</title>
+  <!-- Icon: Simple Icons (CC0), https://github.com/simple-icons/simple-icons -->
+  <rect x=".5" y=".5" width="50" height="27" rx="6" fill="#34393f" stroke="#fff" stroke-opacity=".16"/>
+  <g transform="translate(9 6) scale(.666667)"><path fill="white" d="M0 0v24h6v-6h6v-6H6V6h6v6h6V0Zm18 12v12h6V12Z"/></g>
+  <text x="32" y="18.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="600" fill="white">Pi</text>
+</svg>

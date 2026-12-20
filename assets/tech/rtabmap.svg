@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="32" viewBox="0 -2 108 32" role="img" aria-label="RTAB-Map">
+  <title>RTAB-Map</title>
+  
+  <rect x=".5" y=".5" width="107" height="27" rx="6" fill="#5e52af" stroke="#fff" stroke-opacity=".16"/>
+  <g transform="translate(9 6) scale(.666667)"><g fill="none" stroke="white" color="white" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m3 16 6-10 7 11 5-12M3 16l13 1M9 6l12-1"/><g fill="currentColor"><circle cx="3.5" cy="16" r="2"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="17" r="2"/><circle cx="20.5" cy="5" r="2"/></g></g></g>
+  <text x="32" y="18.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.2" font-weight="600" fill="white">RTAB-Map</text>
+</svg>
