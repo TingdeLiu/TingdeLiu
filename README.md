@@ -13,7 +13,7 @@ I’m based in Beijing, where I work on **embodied agents** and **vision-languag
 
 ## <img src="./assets/work.svg" width="22" alt=""> Industry and research
 
-- **[XYZ Embodied AI](https://xyz-eai.com/en/index.html)** · I’m on the **NavBrain team**. Since 2025, I’ve been building a navigation framework that connects perception, spatial memory, planning and control on real robots.
+- **[XYZ Embodied AI](https://xyz-eai.com/en/index.html)** · I’m on the **NavBrain team**. Since 2025, I’ve been building a embodied navigation framework that connects perception, spatial memory, planning and control on real robots.
 - **[IPH Hannover](https://www.iph-hannover.de/de/)** · I worked on robotics and applied AI, integrating sensors and analyzing their measurements with deep learning.
 - **[IKG](https://www.ikg.uni-hannover.de/en/)** · My research in machine learning and multimodal AI focused on vision-language models (VLMs) and fine-tuning large language models.
 
